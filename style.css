@@ -400,6 +400,10 @@ nav ul li a:hover:after{
     display: block;
     transition: transform 0.5s;
 }
+.work-square img{
+    aspect-ratio: 1;
+    object-fit: cover;
+}
 .layer{
     width: 100%;
     height: 0;
@@ -691,11 +695,71 @@ form button[type="submit"]:hover{
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
 }
-.mathworks-image-grid{
+.mathworks-image-grid,
+.closed-control-model-grid{
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
+}
+.mathworks-image-grid{
     margin-bottom: 30px;
+}
+.motion-analysis-report{
+    margin-top: 44px;
+    padding: clamp(22px, 4vw, 36px);
+    border: 1px solid #e6d6c6;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #fffaf4, #f7efe5);
+    box-shadow: 0 12px 30px rgba(52, 29, 5, 0.06);
+}
+.motion-analysis-report h3{
+    margin: 0 0 22px;
+    color: #341d05;
+    font-size: clamp(24px, 3vw, 34px);
+}
+.motion-analysis-report ol{
+    counter-reset: motion-finding;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.motion-analysis-report li{
+    counter-increment: motion-finding;
+    position: relative;
+    min-width: 0;
+    margin: 0;
+    padding: 19px 20px 19px 58px;
+    border: 1px solid #eadfd4;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.82);
+    color: #5f4b39;
+    font-size: 16px;
+    line-height: 1.7;
+}
+.motion-analysis-report li::before{
+    content: counter(motion-finding, lower-alpha);
+    position: absolute;
+    top: 17px;
+    left: 17px;
+    display: grid;
+    width: 28px;
+    height: 28px;
+    place-items: center;
+    border-radius: 50%;
+    background: #f0e2d2;
+    color: #8f6034;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.motion-analysis-report li:last-child{
+    grid-column: 1 / -1;
+}
+.motion-analysis-report strong{
+    color: #341d05;
+    font-weight: 700;
 }
 .garage-model-card{
     min-width: 0;
@@ -720,6 +784,13 @@ form button[type="submit"]:hover{
     height: 480px;
     outline-offset: -4px;
     touch-action: none;
+}
+.closed-control-wheel-viewer{
+    min-height: 0;
+    aspect-ratio: 1011 / 741;
+}
+.closed-control-model-grid .closed-control-wheel-viewer canvas{
+    height: 100%;
 }
 .garage-model-status{
     position: absolute;
@@ -802,6 +873,9 @@ form button[type="submit"]:hover{
 .copy-code-button:focus-visible{
     background: #493a2d;
     border-color: #b9a38c;
+}
+.code-expand-button{
+    margin-top: 12px;
 }
 .code-placeholder{
     min-height: 320px;
@@ -965,8 +1039,18 @@ nav .fa-solid{
      .garage-model-viewer canvas{
          height: 360px;
      }
-     .mathworks-image-grid{
+     .mathworks-image-grid,
+     .closed-control-model-grid{
          grid-template-columns: 1fr;
+     }
+     .motion-analysis-report li{
+         font-size: 16px;
+     }
+     .motion-analysis-report ol{
+         grid-template-columns: 1fr;
+     }
+     .motion-analysis-report li:last-child{
+         grid-column: auto;
      }
      .project-photo-placeholder{
          min-height: 200px;

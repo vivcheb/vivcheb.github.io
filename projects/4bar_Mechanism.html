@@ -31,11 +31,11 @@
 
 <main class="container project-content">
     <section class="project-section project-intro" aria-labelledby="project-intro-title">
-        <img class="project-intro-image" src="../images/work1.png" alt="Placeholder image for 4bar mechanism project">
+        <img class="project-intro-image" src="../images/ME360/4%20Bar%20Linkage/fourbar-cad-assembly-front.png" alt="Front view of the four-bar linkage CAD assembly">
         <div class="project-copy">
             <span class="project-kicker">Overview</span>
             <h2 id="project-intro-title">4bar Mechanism</h2>
-            <p>Project details coming soon.</p>
+            <p>Designed and analyzed a four-bar linkage using CAD and motion analysis, evaluating its trace path, velocity, torque, reaction forces, and power.</p>
         </div>
     </section>
 
@@ -43,33 +43,53 @@
         <div class="project-section-heading"><h2 id="project-timeline-title">Project timeline</h2></div>
         <div class="project-timeline">
             <nav class="timeline-track" aria-label="Project stages">
-                <a class="timeline-step" href="#design">Design</a><span class="timeline-arrow" aria-hidden="true">&rarr;</span>
                 <a class="timeline-step" href="#cad">CAD</a><span class="timeline-arrow" aria-hidden="true">&rarr;</span>
-                <a class="timeline-step" href="#prototype">Prototype</a><span class="timeline-arrow" aria-hidden="true">&rarr;</span>
-                <a class="timeline-step" href="#code">Code</a>
+                <a class="timeline-step" href="#motion-analysis">Motion Analysis</a>
             </nav>
         </div>
     </section>
 
-    <section class="project-section" id="design" aria-labelledby="design-title">
-        <div class="project-section-heading"><span class="project-kicker">01 / Design</span><h2 id="design-title">Design</h2></div>
-        <div class="project-gallery" aria-label="Design photo placeholders">
-            <div class="project-photo-placeholder" role="img" aria-label="Design photo placeholder"><span>Add design photo</span></div>
-            <div class="project-photo-placeholder" role="img" aria-label="Second design photo placeholder"><span>Add design photo</span></div>
-            <div class="project-photo-placeholder" role="img" aria-label="Third design photo placeholder"><span>Add design photo</span></div>
-        </div>
-    </section>
     <section class="project-section" id="cad" aria-labelledby="cad-title">
-        <div class="project-section-heading"><span class="project-kicker">02 / CAD</span><h2 id="cad-title">3D model</h2></div>
-        <figure class="project-model-figure"><div class="model-viewer-placeholder" role="img" aria-label="Placeholder for an embedded 3D CAD model">3D model viewer space</div></figure>
+        <div class="project-section-heading"><span class="project-kicker">01 / CAD</span><h2 id="cad-title">Four-Bar Linkage Assembly</h2></div>
+        <figure class="project-model-figure">
+            <img class="project-prototype-image" src="../images/ME360/4%20Bar%20Linkage/fourbar-cad-assembly-front.png" alt="Front view of the four-bar linkage CAD assembly">
+            <figcaption>Front view of the four-bar linkage assembly.</figcaption>
+        </figure>
     </section>
-    <section class="project-section" id="prototype" aria-labelledby="prototype-title">
-        <div class="project-section-heading"><span class="project-kicker">03 / Prototype</span><h2 id="prototype-title">Built system</h2></div>
-        <figure class="project-prototype-figure"><div class="project-photo-placeholder" role="img" aria-label="Prototype photo placeholder"><span>Add prototype photo</span></div></figure>
-    </section>
-    <section class="project-section" id="code" aria-labelledby="code-title">
-        <div class="project-section-heading"><span class="project-kicker">04 / Code</span><h2 id="code-title">Project code</h2></div>
-        <pre class="code-placeholder"><code>Project code goes here</code></pre>
+    <section class="project-section" id="motion-analysis" aria-labelledby="motion-analysis-title">
+        <div class="project-section-heading"><span class="project-kicker">02 / Motion Analysis</span><h2 id="motion-analysis-title">Mechanism Performance</h2></div>
+        <div class="mathworks-image-grid" aria-label="Four-bar linkage motion analysis results">
+            <figure class="project-model-figure">
+                <img class="project-prototype-image" src="../images/ME360/4%20Bar%20Linkage/fourbar-trace-path.png" alt="Trace path from the four-bar linkage motion analysis">
+                <figcaption>Trace path.</figcaption>
+            </figure>
+            <figure class="project-model-figure">
+                <img class="project-prototype-image" src="../images/ME360/4%20Bar%20Linkage/fourbar-velocity.png" alt="Velocity results from the four-bar linkage motion analysis">
+                <figcaption>Linkage velocity.</figcaption>
+            </figure>
+            <figure class="project-model-figure">
+                <img class="project-prototype-image" src="../images/ME360/4%20Bar%20Linkage/fourbar-torque.png" alt="Torque results from the four-bar linkage motion analysis">
+                <figcaption>Required torque.</figcaption>
+            </figure>
+            <figure class="project-model-figure">
+                <img class="project-prototype-image" src="../images/ME360/4%20Bar%20Linkage/fourbar-reactions.png" alt="Reaction force results from the four-bar linkage motion analysis">
+                <figcaption>Joint reaction forces.</figcaption>
+            </figure>
+            <figure class="project-model-figure">
+                <img class="project-prototype-image" src="../images/ME360/4%20Bar%20Linkage/fourbar-power-600rpm.png" alt="Power results for the four-bar linkage at 600 RPM">
+                <figcaption>Power at 600 RPM.</figcaption>
+            </figure>
+        </div>
+        <div class="motion-analysis-report" aria-labelledby="motion-analysis-report-title">
+            <h3 id="motion-analysis-report-title">Motion Analysis Report</h3>
+            <ol type="a" role="list" aria-label="Motion analysis findings">
+                <li>At 20 rpm, the motor reaches a maximum driving torque of <strong>0.641&nbsp;N&middot;m</strong>. Its greatest opposing braking torque is <strong>&minus;0.720&nbsp;N&middot;m</strong>.</li>
+                <li>The maximum positive torque occurs at a crank angle of <strong>324&deg;</strong>, as the motor lifts the extension and rocker. Peak braking torque occurs at <strong>156&deg;</strong>.</li>
+                <li>The vertical reaction on Bearing peaks at <strong>13.05&nbsp;N</strong> at <strong>276&deg;</strong>; NewBearing reaches <strong>9.91&nbsp;N</strong> at <strong>24&deg;</strong>. Their average vertical reactions sum to <strong>17.41&nbsp;N</strong>, matching the combined weight of the three moving steel links (<strong>1.775&nbsp;kg</strong>).</li>
+                <li>At <strong>600 rpm (62.8&nbsp;rad/s)</strong>, the simulated peak power is approximately <strong>1.12&nbsp;kW (1,120&nbsp;W)</strong> at <strong>0&deg;</strong>, equivalent to <strong>17.8&nbsp;N&middot;m</strong> of torque. Power swings between <strong>+1,120&nbsp;W</strong> and <strong>&minus;615&nbsp;W</strong> over a cycle, with link inertia dominating at this speed.</li>
+                <li>Motor torque is negative from <strong>78&deg; to 246&deg;</strong>, when the motor brakes the descending extension and rocker. Gravity and link momentum tend to drive the crank ahead, so the motor absorbs energy to maintain constant speed. In the frictionless simulation, <strong>1.25&nbsp;J</strong> absorbed during descent balances the <strong>1.25&nbsp;J</strong> used to lift the links, giving zero net work per turn.</li>
+            </ol>
+        </div>
     </section>
 </main>
 

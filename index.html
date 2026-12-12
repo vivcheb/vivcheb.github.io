@@ -235,13 +235,14 @@
         {
             title: '4bar Mechanism',
             description: 'Mechanism design project. Project details coming soon.',
-            image: 'images/work1.png',
+            image: 'images/ME360/4%20Bar%20Linkage/fourbar-cad-assembly-front.png',
             href: 'projects/4bar_Mechanism.html'
         },
         {
             title: 'Closed Control',
             description: 'Control systems project. Project details coming soon.',
-            image: 'images/work1.png',
+            image: 'images/ME360/Closed%20Control/closed%20control.jpg',
+            square: true,
             href: 'projects/Closed_Control.html'
         },
         {
@@ -255,7 +256,7 @@
     function renderProjects(projects, container) {
         projects.forEach((project) => {
             const card = document.createElement(project.href ? 'a' : 'div');
-            card.className = 'work';
+            card.className = project.square ? 'work work-square' : 'work';
             if (project.href) {
                 card.href = project.href;
                 card.setAttribute('aria-label', `View ${project.title} project`);
