@@ -384,7 +384,7 @@ nav ul li a:hover:after{
     grid-gap: 40px;
     margin-top: 50px;
 }
-#classPlotterProject[hidden]{
+#seeMoreProjects[hidden]{
     display: none;
 }
 .work{
@@ -686,6 +686,61 @@ form button[type="submit"]:hover{
 .project-prototype-figure{
     margin: 0;
 }
+.garage-model-grid{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+.mathworks-image-grid{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.garage-model-card{
+    min-width: 0;
+    margin: 0;
+}
+.garage-model-card h3{
+    margin: 0 0 12px;
+    color: #341d05;
+    font-weight: 600;
+}
+.garage-model-viewer{
+    position: relative;
+    min-height: 480px;
+    overflow: hidden;
+    border: 1px solid #c8ae93;
+    border-radius: 14px;
+    background: #f7f3ee;
+}
+.garage-model-viewer canvas{
+    display: block;
+    width: 100%;
+    height: 480px;
+    outline-offset: -4px;
+    touch-action: none;
+}
+.garage-model-status{
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 24px;
+    color: #76583a;
+    text-align: center;
+    pointer-events: none;
+}
+.garage-model-status[hidden]{
+    display: none;
+}
+.garage-model-instructions{
+    margin: 12px 0 0;
+    color: #76583a;
+    font-size: 14px;
+}
 .model-viewer-placeholder{
     min-height: 480px;
     background:
@@ -700,6 +755,13 @@ form button[type="submit"]:hover{
     object-fit: contain;
     border-radius: 14px;
     background: #f7f3ee;
+}
+.project-video{
+    display: block;
+    width: 100%;
+    max-height: 680px;
+    border-radius: 14px;
+    background: #211c17;
 }
 .project-model-figure figcaption,
 .project-prototype-figure figcaption{
@@ -784,6 +846,12 @@ nav .fa-solid{
 }
 @media only screen and (max-width: 900px){
     .work-list{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media only screen and (max-width: 1100px){
+    .garage-model-grid{
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
@@ -889,6 +957,15 @@ nav .fa-solid{
          transform: rotate(90deg);
      }
      .project-gallery{
+         grid-template-columns: 1fr;
+     }
+     .garage-model-grid{
+         grid-template-columns: 1fr;
+     }
+     .garage-model-viewer canvas{
+         height: 360px;
+     }
+     .mathworks-image-grid{
          grid-template-columns: 1fr;
      }
      .project-photo-placeholder{

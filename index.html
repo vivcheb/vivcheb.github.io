@@ -50,7 +50,7 @@
                 <ul>
                     <li class="experience-item">
                         <div class="experience-row">
-                            <img class="company-logo" src="images/3VIMA.png" alt="3VIMA logo">
+                            <img class="company-logo" src="images/Company logos/3VIMA.png" alt="3VIMA logo">
                             <div class="experience-copy">
                                 <span>Mechanical Engineering Intern - 3VIMA</span>
                                 <br>Feb 2026 - Jun 2026
@@ -60,7 +60,17 @@
                     </li>
                     <li class="experience-item">
                         <div class="experience-row">
-                            <img class="company-logo" src="images/CAPA.png" alt="CAPA logo">
+                            <img class="company-logo" src="images/Company logos/BostonUni.png" alt="Boston University logo">
+                            <div class="experience-copy">
+                                <span>LETS student employee - Boston University IT</span>
+                                <br>Sept 2024 - Now
+                                <br>Provided technical support and on-the-spot troubleshooting for classroom audio/visual equipment at Boston University, directly resolving technical issues and logging service tickets.
+                            </div>
+                        </div>
+                    </li>
+                    <li class="experience-item">
+                        <div class="experience-row">
+                            <img class="company-logo" src="images/Company logos/CAPA.png" alt="CAPA logo">
                             <div class="experience-copy">
                                 <span>Youth Office Staff - CAPA</span>
                                 <br>Jun 2022 - Aug 2026
@@ -70,21 +80,11 @@
                     </li>
                     <li class="experience-item">
                         <div class="experience-row">
-                            <img class="company-logo" src="images/poppedup.png" alt="Popped Up logo">
+                            <img class="company-logo" src="images/Company logos/poppedup.png" alt="Popped Up logo">
                             <div class="experience-copy">
                                 <span>Multimedia Lead - Popped Up!</span>
                                 <br>Aug 2025 - Now
                                 <br>Developed and executed content strategies across Instagram, TikTok, and LinkedIn to increase social media engagement, follower growth, and brand visibility.
-                            </div>
-                        </div>
-                    </li>
-                    <li class="experience-item">
-                        <div class="experience-row">
-                            <img class="company-logo" src="images/BostonUni.png" alt="Boston University logo">
-                            <div class="experience-copy">
-                                <span>LETS student employee - Boston University IT</span>
-                                <br>Sept 2024 - Now
-                                <br>Provided technical support and on-the-spot troubleshooting for classroom audio/visual equipment at Boston University, directly resolving technical issues and logging service tickets.
                             </div>
                         </div>
                     </li>
@@ -94,7 +94,7 @@
                 <ul>
                     <li class="experience-item">
                         <div class="experience-row">
-                            <img class="company-logo" src="images/BostonUni.png" alt="Boston University logo">
+                            <img class="company-logo" src="images/Company logos/BostonUni.png" alt="Boston University logo">
                             <div class="experience-copy">
                                 <span>Boston University & Kilachand Honors College</span>
                                 <br>B.S. Mechanical Engineering and Robotics
@@ -104,7 +104,7 @@
                     </li>
                     <li class="experience-item">
                         <div class="experience-row">
-                            <img class="company-logo" src="images/USYD.png" alt="University of Sydney logo">
+                            <img class="company-logo" src="images/Company logos/USYD.png" alt="University of Sydney logo">
                             <div class="experience-copy">
                                 <span>University of Sydney</span>
                                 <br>Study Abroad Program in Mechanical Engineering
@@ -114,7 +114,7 @@
                     </li>
                     <li class="experience-item">
                         <div class="experience-row">
-                            <img class="company-logo" src="images/THHS.png" alt="Townsend Harris logo">
+                            <img class="company-logo" src="images/Company logos/THHS.png" alt="Townsend Harris logo">
                             <div class="experience-copy">
                                 <span>Townsend Harris High School</span>
                                 <br>High School Diploma with Honors
@@ -160,7 +160,7 @@
         <div class="work-list" id="projectsList"></div>
         <button type="button" class="btn" id="seeMoreBtn">See More</button>
         <!---------------class plotter exercise--------------->
-        <div class="work-list" id="classPlotterProject" hidden></div>
+        <div class="work-list" id="seeMoreProjects" hidden></div>
     </div>
 </div>
 <!---------------contact--------------->
@@ -222,45 +222,33 @@
     }
 
 </script>
-<!---------------portfolio projects--------------->
 <script>
     const workList = document.getElementById('projectsList');
     const seeMoreBtn = document.getElementById('seeMoreBtn');
     const projects = [
         {
-            title: 'Deskinator',
-            description: 'Built a fully autonomous robot vacuum using CAD, custom fabrication, and Arduino programming, featuring obstacle avoidance and adaptive navigation.',
-            image: 'images/EK210.png',
-            href: 'projects/Deskinator.html'
-        },
-        {
             title: '2.5 DOF System Project',
             description: 'This 2.5 degree-of-freedom project involves designing and building a slider in the X-Y plane that causes an end effector to roll, pitch, yaw and move in the Z direction.',
-            image: 'images/ME360_2.png',
+            image: 'images/ME360/2.5 DOF/ME360_2.png',
             href: 'projects/2.5%20DOF.html'
         },
         {
-            title: 'Robotic Arm',
-            description: 'This 3-degree-of-freedom robotic arm features Wi-Fi connectivity and MQTT integration, enabling full remote control outside the standard Arduino serial interface.',
-            image: 'images/robot_arm.png',
-            href: 'projects/ME416_RobotArm.html'
+            title: '4bar Mechanism',
+            description: 'Mechanism design project. Project details coming soon.',
+            image: 'images/work1.png',
+            href: 'projects/4bar_Mechanism.html'
         },
         {
-            title: 'Truss Bridge Design',
-            description: 'Designed and analyzed a truss bridge model using CAD software, optimizing for load distribution. Used MATLAB to simulate stress and strain under various load conditions.',
-            image: 'images/truss.png',
-            href: 'projects/Truss_Bridge_Design.html'
+            title: 'Closed Control',
+            description: 'Control systems project. Project details coming soon.',
+            image: 'images/work1.png',
+            href: 'projects/Closed_Control.html'
         },
         {
-            title: 'Hybrid Introduction Project',
-            description: 'Developed a rocket nozzle system with an Arduino-controlled circuit using MOSFETs to trigger an EMatch and actuate a solenoid, while capturing real-time load cell data.',
-            image: 'images/HIP.png'
-        },
-        {
-            title: 'Temperature Sensor',
-            description: 'Developed a temperature monitoring system using Arduino, capable of measuring and displaying real-time temperature data and triggering alert systems when temperature exceeds present limits.',
-            image: 'images/EK131.png',
-            href: 'projects/Temperature_Sensor.html'
+            title: 'Garage Door',
+            description: 'Designed a garage door mechanism that moves between the closed and open positions using a four-bar linkage.',
+            image: 'images/ME360/Garage/garage%20assembly%20img2.png',
+            href: 'projects/Garage_Door.html'
         }
     ];
 
@@ -285,38 +273,68 @@
 
     renderProjects(projects, workList);
 
-    //---------------see more projects---------------
-    const classPlotterProject = {
-        title: 'Class Plotter Exercise',
-        description: 'In class assembly of the first linear stage, which was then used to plot a 2D image using a pen and a stepper motor.',
-        image: 'images/ME360_1.png',
-        href: 'projects/Class_Plotter_Exercise.html'
-    };
-    const classPlotterContainer = document.getElementById('classPlotterProject');
-    let classPlotterVisible = false;
+    const seeMoreProjects = [
+        {
+            title: 'Deskinator',
+            description: 'Built a fully autonomous robot vacuum using CAD, custom fabrication, and Arduino programming, featuring obstacle avoidance and adaptive navigation.',
+            image: 'images/EK210/Deskinator.png',
+            href: 'projects/Deskinator.html'
+        },
+        {
+            title: 'Robotic Arm',
+            description: 'This 3-degree-of-freedom robotic arm features Wi-Fi connectivity and MQTT integration, enabling full remote control outside the standard Arduino serial interface.',
+            image: 'images/ME416/Rastic Crane/robot_arm.png',
+            href: 'projects/ME416_RobotArm.html'
+        },
+        {
+            title: 'Truss Bridge Design',
+            description: 'Designed and analyzed a truss bridge model using CAD software, optimizing for load distribution. Used MATLAB to simulate stress and strain under various load conditions.',
+            image: 'images/ME301/truss.png',
+            href: 'projects/Truss_Bridge_Design.html'
+        },
+        {
+            title: 'Hybrid Introduction Project',
+            description: 'Developed a rocket nozzle system with an Arduino-controlled circuit using MOSFETs to trigger an EMatch and actuate a solenoid, while capturing real-time load cell data.',
+            image: 'images/etc proj/HIP.png'
+        },
+        {
+            title: 'Temperature Sensor',
+            description: 'Developed a temperature monitoring system using Arduino, capable of measuring and displaying real-time temperature data and triggering alert systems when temperature exceeds present limits.',
+            image: 'images/EK131/Temperature_Sensor.png',
+            href: 'projects/Temperature_Sensor.html'
+        },
+        {
+            title: 'Class Plotter Exercise',
+            description: 'In class assembly of the first linear stage, which was then used to plot a 2D image using a pen and a stepper motor.',
+            image: 'images/ME360/Linear Actuator/ME360_1.png',
+            href: 'projects/Class_Plotter_Exercise.html'
+        }
+    ];
+    const seeMoreContainer = document.getElementById('seeMoreProjects');
+    let seeMoreVisible = false;
 
     seeMoreBtn.addEventListener('click', () => {
-        classPlotterVisible = !classPlotterVisible;
-        if (classPlotterVisible) {
-            classPlotterContainer.hidden = false;
-            renderProjects([classPlotterProject], classPlotterContainer);
+        seeMoreVisible = !seeMoreVisible;
+        if (seeMoreVisible) {
+            seeMoreContainer.hidden = false;
+            renderProjects(seeMoreProjects, seeMoreContainer);
         } else {
-            classPlotterContainer.hidden = true;
-            classPlotterContainer.replaceChildren();
+            seeMoreContainer.hidden = true;
+            seeMoreContainer.replaceChildren();
         }
-        seeMoreBtn.textContent = classPlotterVisible ? 'Show Less' : 'See More';
+        seeMoreBtn.textContent = seeMoreVisible ? 'Show Less' : 'See More';
     });
 
-    const scriptURL = 'https://script.google.com/macros/s/AKfycbyGqhHrN_lOVbW8obEpaPz3LBfiCt01cOZhAOAlzVlQfiuMqOyBrIsYJ3UqMzbWNtKa7A/exec'
-    const form = document.forms['personal website contact form']
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbyGqhHrN_lOVbW8obEpaPz3LBfiCt01cOZhAOAlzVlQfiuMqOyBrIsYJ3UqMzbWNtKa7A/exec';
+    const form = document.forms['personal website contact form'];
 
-    form.addEventListener('submit', e => {
-        e.preventDefault()
+    form.addEventListener('submit', (event) => {
+        event.preventDefault();
         fetch(scriptURL, { method: 'POST', body: new FormData(form) })
             .then(response => response.json())
             .then(response => console.log('Success!', response))
-            .catch(error => console.error('Error!', error.message))
-    })
+            .catch(error => console.error('Error!', error.message));
+    });
 </script>
 </body>
 </html>
