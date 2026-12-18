@@ -59,7 +59,67 @@
 
     <section class="project-section" id="code" aria-labelledby="code-title">
         <div class="project-section-heading"><span class="project-kicker">02 / Code</span><h2 id="code-title">Plotter code</h2></div>
-        <pre class="code-placeholder"><code>Project code goes here</code></pre>
+        <pre class="code-placeholder"><code>// USES THE MKS BASE BOARD TO CONTROL THE X MOTOR THROUGH THE STEP AND DIR PINS
+// OTHER MOTORS, i.e. Y,Z, E0 AND E1, CAN ALSO BE USED BY ACTIVATING THE ASSOCIATED PINS
+
+// PIN DEFINITIONS:
+#define X_STEP_PIN         54
+#define X_DIR_PIN          55
+#define X_ENABLE_PIN       38
+#define X_CS_PIN           53
+
+#define Y_STEP_PIN         60
+#define Y_DIR_PIN          61
+#define Y_ENABLE_PIN       56
+#define Y_CS_PIN           49
+
+#define Z_STEP_PIN         46
+#define Z_DIR_PIN          48
+#define Z_ENABLE_PIN       62
+#define Z_CS_PIN           40
+
+#define E0_STEP_PIN        26
+#define E0_DIR_PIN         28
+#define E0_ENABLE_PIN      24
+#define E0_CS_PIN          42
+
+#define E1_STEP_PIN        36
+#define E1_DIR_PIN         34
+#define E1_ENABLE_PIN      30
+#define E1_CS_PIN          44
+
+void setup() {
+  pinMode(X_STEP_PIN,OUTPUT);
+  pinMode(X_DIR_PIN,OUTPUT);
+  pinMode(X_ENABLE_PIN,OUTPUT);
+
+  digitalWrite(X_ENABLE_PIN, LOW);  // Enables X motor
+}
+
+void loop() {
+
+  digitalWrite(X_DIR_PIN, HIGH);    // ONE REV CLOCKWISE
+  for (int ct=1;ct&lt;3200;ct++){      // MKS BOARD USES 16 TO 1 MICROSTEPPING,
+                                    // SO 1 REV = 16 X 200 = 3200 STEPS
+    step_x();
+  }
+  delay(3000);                    // PAUSE FOR 3 SECONDS
+
+  digitalWrite(X_DIR_PIN, LOW);   // ONE REV COUNTERCLOCKWISE
+  for (int ct=1;ct&lt;3200;ct++){
+    step_x();
+  }
+
+  digitalWrite(X_ENABLE_PIN,HIGH);  // Disables X motor
+  while(true);
+}
+
+void step_x(){    // SENDS A PULSE TO STEP PIN
+    digitalWrite(X_STEP_PIN, HIGH);
+    delayMicroseconds(1);
+    digitalWrite(X_STEP_PIN, LOW);
+    delayMicroseconds(100);  // THIS CONTROLS THE SPEED OF THE MOTOR (&gt;50uS)
+}</code></pre>
     </section>
 </main>
 
